@@ -83,7 +83,7 @@ const ANIMS = [
   { name: 'Cycling',          label: '🚲 自転車' },
 ];
 const SLEEP_ANIM = 'Sleep_Normally';
-const CLOSED_TEX_URL = 'texture_closed.png?v=20261212-2';
+const CLOSED_TEX_URL = 'texture_closed.png?v=20261212-3';
 
 const stage = document.getElementById('stage');
 const loadingEl = document.getElementById('loading');
@@ -225,7 +225,7 @@ manager.onProgress = (url, loaded, total) => {
 };
 
 const loader = new GLTFLoader(manager);
-loader.load('tealcape.glb?v=20261212-2', (gltf) => {
+loader.load('tealcape.glb?v=20261212-3', (gltf) => {
   const model = gltf.scene;
   model.traverse((o) => {
     if (o.isMesh) {
